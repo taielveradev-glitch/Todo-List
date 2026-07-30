@@ -1,0 +1,162 @@
+/* --- ESTILOS PROFESIONALES --- */
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f9; /* Color de fondo suave */
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+#lista-tareas {
+    background: white; /* El "card" de la app */
+    padding: 20px;
+    border-radius: 15px; /* Bordes redondeados modernos */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Sombra suave para dar profundidad */
+    list-style: none; /* Quitamos los puntos de la lista */
+    width: 90%;
+}
+
+.tarea-item {
+    display: flex;
+    align-items: center; /* Alinea todo al centro verticalmente */
+    gap: 15px; /* Espacio entre checkbox, texto y botón */
+    padding: 10px 0;
+    border-bottom: 1px solid #eee; /* Línea divisoria sutil */
+}
+
+.boton-borrar {
+    margin-left: auto; /* Empuja el botón a la derecha del todo */
+    background: #ff5e5e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.boton-borrar:hover {
+    background: #ff3333;
+    transform: scale(1.20); /* Un pequeño zoom al pasar el mouse */
+    transition: 0.2s;
+}
+
+/* --- ESTILOS NUEVOS PARA INPUT, BOTONES Y CONTENEDOR --- */
+
+#contenedor-app {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Filtros */
+.filtros {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.filtros button {
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.filtros button:hover {
+    background-color: #f0f0f5;
+    border-color: #bbb;
+}
+
+/* Entrada de Datos */
+.entrada-datos {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+#nueva-tarea {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+#nueva-tarea:focus {
+    border-color: #999;
+}
+
+#boton-agregar-tarea,
+#btn-eliminar-todo {
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+#boton-agregar-tarea:hover,
+#btn-eliminar-todo:hover {
+    background-color: #f0f0f5;
+    border-color: #bbb;
+}
+
+#contador-tareas {
+    margin-top: 15px;
+    font-size: 15px;
+    color: #333;
+}
+
+/* Esto se aplica solo si el ancho es menor a 600px (típico de celulares) */
+@media (max-width: 600px) {
+    #lista-tareas {
+        width: 90%; /* En celular, ocupamos casi todo el ancho */
+    }
+
+    .tarea-item {
+        font-size: 14px; /* Un poco más pequeño para que no se corte el texto */
+        padding: 15px; /* Más espacio para tocar con el dedo */
+    }
+}
+
+/* --- ANIMACIONES PROFESIONALES --- */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(-10px); /* Empieza un poco más arriba */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0); /* Llega a su posición normal */
+    }
+}
+
+/* Aplicamos la animación a cada item de la lista cuando se crea */
+.tarea-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    animation: aparecer 0.3s ease-out; /* Duración de 0.3 segundos y efecto suave */
+}
+
+/* Transición suave para cuando el texto se tacha al completarse */
+.tarea-item span {
+    transition: all 0.2s ease;
+}
+
+
+
+
+
